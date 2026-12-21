@@ -2,7 +2,7 @@
 ### Sistem Pengelolaan Pembelian, Penjualan, dan Persediaan Barang
 
 <p align="center">
-  **✨ TOKO CANDRA CELL ✨**
+  ✨ TOKO CANDRA CELL ✨
 
   Tugas Besar Sistem Basis Data · 2026
 
